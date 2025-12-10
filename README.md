@@ -29,19 +29,19 @@ The translator uses Natural Language Processing (NLP) and Large Language Models 
 
 Python
 
-NLP / LLM models (OpenAI / HuggingFace / custom model)
+NLP
 
-FastAPI / Flask (optional backend)
+FastAPI 
 
-BeautifulSoup / Scrapers (optional: fetch privacy policies directly from website)
+Bart
 
-Streamlit / React (optional UI)
+Streamlit 
 
 📦 Installation
 
 Clone the repo:
 
-git clone https://github.com/<your-username>/privacy-policy-translator.git
+git clone [https://github.com/<your-username>/privacy-policy-translator.git](https://github.com/Deepak-Birkhani/Privacy-Policy-Translator-Summarizer.git)
 cd privacy-policy-translator
 
 
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 ▶️ Usage
 Run the translator:
-python translator.py
+python webapp.py
 
 Input Examples:
 
@@ -71,16 +71,7 @@ Cookies are used to track user activity
 
 Data is stored as long as your account is active
 
-📁 Project Structure
-privacy-policy-translator/
-│── translator.py
-│── utils/
-│   ├── cleaner.py
-│   ├── summarizer.py
-│── models/
-│── README.md
-│── requirements.txt
-│── sample_policies/
+
 
 💡 How It Works
 
